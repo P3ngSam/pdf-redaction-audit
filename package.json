@@ -1,0 +1,27 @@
+{
+  "name": "pdf-redaction-audit",
+  "version": "1.0.0",
+  "description": "Local zero-upload CLI audit tool that checks whether black-box PDF redactions actually deleted underlying text, sensitive patterns, and metadata.",
+  "type": "module",
+  "bin": {
+    "pdf-redaction-audit": "./bin/audit.mjs"
+  },
+  "scripts": {
+    "test": "node test/audit.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "privacy",
+    "security",
+    "audit",
+    "metadata",
+    "offline",
+    "cli"
+  ],
+  "author": "P3ngSam (https://localstatement.p3ngsam.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
